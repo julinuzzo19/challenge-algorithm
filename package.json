@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "start": "npx tsx index.ts",
+    "test": "npx tsx test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.5"
+  }
+}
